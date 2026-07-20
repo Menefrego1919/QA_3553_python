@@ -1,0 +1,2 @@
+hello, automated test!
+second line
